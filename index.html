@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>everyword — translation for live events</title>
+<meta name="description" content="everyword staffs interpreters, sound, captions and broadcast in one crew so every person in your room or stream hears the show in their own language, the moment it happens." />
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="everyword" />
+<meta name="theme-color" content="#F2EDE4" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Big+Shoulders+Display:wght@500;700;900&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans+KR:wght@400;500&family=Noto+Sans+Arabic:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<!-- ── Nav ──────────────────────────────────────── -->
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <div class="brand">
+      <span class="dot"></span>
+      <span>everyword<span class="brand-accent">.</span></span>
+    </div>
+    <div class="nav-links">
+      <a href="#demo-section">The console</a>
+      <a href="#cases-section">Use cases</a>
+      <a href="#languages-section">Languages</a>
+      <a href="#pricing-section">Pricing</a>
+      <a href="#about-section">Studio</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#" class="mono nav-signin">Sign in</a>
+      <button class="btn btn-primary" data-book type="button">
+        Book a quote
+        <svg class="btn-arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 7h12M8 2l5 5-5 5"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ── Hero ─────────────────────────────────────── -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-meta">
+      <div class="hero-meta-left">
+        <span class="live-dot"><i></i> 4 events live now</span>
+        <span class="eyebrow">Frankfurt · São Paulo · Kyoto · Lagos</span>
+      </div>
+      <div class="eyebrow hero-meta-right">
+        <span>est. 2019</span>
+        <span class="sep">·</span>
+        <span>168 languages</span>
+      </div>
+    </div>
+
+    <h1 class="display hero-headline">
+      Translation
+      <br />
+      for live <span class="italic accent">events</span>.
+    </h1>
+
+    <div class="hero-sub-grid">
+      <p class="hero-sub-text">
+        <span class="ink">everyword</span> staffs interpreters, sound, captions
+        and broadcast in one crew — so every person in your room or on your
+        stream hears the show in their own language, the moment it happens.
+      </p>
+      <div class="hero-sub-ctas">
+        <button class="btn btn-primary" data-book type="button">
+          Book a quote
+          <svg class="btn-arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 7h12M8 2l5 5-5 5"/></svg>
+        </button>
+        <a class="btn btn-ghost" href="#demo-section">See it live</a>
+      </div>
+    </div>
+
+    <div class="hero-ticker" id="hero-ticker">
+      <div class="hero-ticker-col">
+        <span class="eyebrow">Now playing</span>
+        <span class="mono hero-ticker-mono" id="hero-ticker-counter">01 / 18</span>
+      </div>
+      <div class="display hero-ticker-text" id="hero-ticker-text"></div>
+      <div class="hero-ticker-col hero-ticker-col-right">
+        <span class="eyebrow" id="hero-source-code">Source · EN</span>
+        <span class="mono hero-ticker-mono" id="hero-source-lang">English</span>
+      </div>
+    </div>
+
+    <div class="hero-chips no-bar" id="hero-chips"></div>
+  </div>
+</section>
+
+<!-- ── Marquee ──────────────────────────────────── -->
+<section class="marquee" aria-label="Recent clients">
+  <div class="marquee-track" id="marquee-track"></div>
+</section>
+
+<!-- ── Live demo ────────────────────────────────── -->
+<section class="rule section-pad" id="demo-section">
+  <div class="wrap">
+    <div class="head-grid">
+      <div>
+        <span class="eyebrow">§ 02 · The console</span>
+        <h2 class="display head-title">See it <span class="italic">running</span>.</h2>
+      </div>
+      <p class="head-desc">
+        A live look at the everyword console. Every speaker line flows into our
+        interpreter booth and out into translated captions, audio tracks and
+        broadcast feeds — usually inside 800 milliseconds.
+      </p>
+    </div>
+
+    <div class="demo-card">
+      <div class="demo-card-header">
+        <div class="demo-card-header-left">
+          <span class="live-dot"><i></i> Live</span>
+          <span class="demo-vsep"></span>
+          <span class="mono demo-event-name">Frequency 2026 · Opening Keynote</span>
+          <span class="mono demo-event-loc">Hall A · Berlin</span>
+        </div>
+        <div class="demo-card-header-right">
+          <span class="mono demo-elapsed-lbl">elapsed</span>
+          <span class="mono demo-elapsed" id="demo-elapsed">14:07</span>
+          <button id="demo-play" class="demo-playbtn" data-playing="true" aria-label="Pause" type="button"></button>
+        </div>
+      </div>
+
+      <div class="demo-source">
+        <div class="demo-source-meta">
+          <div class="demo-source-meta-left">
+            <span class="eyebrow">EN · Source</span>
+            <span class="demo-source-speaker">Dr. Imani Okonkwo</span>
+          </div>
+          <span class="mono demo-source-line" id="demo-line-label">line 01 of 04</span>
+        </div>
+        <div class="display demo-source-text" id="demo-source-text"></div>
+      </div>
+
+      <div class="demo-tracks">
+        <div class="demo-tracks-head">
+          <span class="eyebrow">Translated tracks · 4 of 24 shown</span>
+          <span class="mono demo-tracks-head-r">latency · 612ms median</span>
+        </div>
+        <div id="demo-tracks-list"></div>
+      </div>
+
+      <div class="demo-card-footer">
+        <div class="mono demo-booths">
+          <span>● booth #1 · J. Marín</span>
+          <span>● booth #2 · P. Lefèvre</span>
+          <span>● booth #3 · 田中 玲</span>
+          <span>● booth #4 · ر. الزهراني</span>
+        </div>
+        <div class="mono demo-version">everyword/console · v4.2.1</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Use cases ────────────────────────────────── -->
+<section class="rule section-pad" id="cases-section">
+  <div class="wrap">
+    <div class="head-grid head-grid--lg">
+      <div>
+        <span class="eyebrow">§ 03 · Used at</span>
+        <h2 class="display head-title">Wherever people gather to <span class="italic">listen</span>.</h2>
+      </div>
+      <p class="head-desc head-desc-narrow">
+        Conferences book us most often. But we also work concerts, broadcasts,
+        services and summits. The crew, the kit, and the price scale with the
+        room.
+      </p>
+    </div>
+    <div class="cases-grid" id="cases-grid"></div>
+  </div>
+</section>
+
+<!-- ── How it works ─────────────────────────────── -->
+<section class="rule section-pad" id="how-section">
+  <div class="wrap">
+    <div class="how-head">
+      <span class="eyebrow">§ 04 · From brief to broadcast</span>
+      <h2 class="display head-title">Three steps. <span class="italic">One crew.</span></h2>
+    </div>
+    <div class="how-grid" id="how-grid"></div>
+  </div>
+</section>
+
+<!-- ── Stats ────────────────────────────────────── -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-head">
+      <span class="eyebrow stats-eyebrow">§ 05 · The receipts</span>
+    </div>
+    <div class="stats-grid" id="stats-grid"></div>
+  </div>
+</section>
+
+<!-- ── Language wall ────────────────────────────── -->
+<section class="rule section-pad" id="languages-section">
+  <div class="wrap">
+    <div class="head-grid">
+      <div>
+        <span class="eyebrow">§ 06 · The wall</span>
+        <h2 class="display head-title">168 languages, <span class="italic">on call</span>.</h2>
+      </div>
+      <p class="head-desc head-desc-narrow">
+        Including 24 sign languages and a dozen low-resource tongues we built
+        tools for ourselves. If you need a language not on this wall, write us —
+        we've added eleven this year.
+      </p>
+    </div>
+    <div class="lang-wall" id="lang-wall"></div>
+  </div>
+</section>
+
+<!-- ── Pricing ──────────────────────────────────── -->
+<section class="rule section-pad" id="pricing-section">
+  <div class="wrap">
+    <div class="head-grid head-grid--lg">
+      <div>
+        <span class="eyebrow">§ 07 · What it costs</span>
+        <h2 class="display head-title">Plain numbers. <span class="italic">No surprises.</span></h2>
+      </div>
+      <p class="head-desc head-desc-narrow">
+        Every quote includes interpreters, equipment, on-site crew, archive
+        delivery and one round of edits. We bill in your currency and never
+        charge per-minute fees mid-event.
+      </p>
+    </div>
+    <div class="pricing-grid" id="pricing-grid"></div>
+  </div>
+</section>
+
+<!-- ── Quote form ───────────────────────────────── -->
+<section class="rule section-pad" id="quote-section">
+  <div class="wrap">
+    <div class="quote-head">
+      <div class="head-grid">
+        <div>
+          <span class="eyebrow">§ 08 · Get a quote</span>
+          <h2 class="display head-title">Tell us about <span class="italic">your event</span>.</h2>
+        </div>
+        <p class="head-desc head-desc-narrow">
+          Five fields. One reply, within an hour during your working day. No
+          sales tail, no drip campaign.
+        </p>
+      </div>
+    </div>
+
+    <form class="quote-form" id="quote-form" autocomplete="off">
+      <label class="quote-field">
+        <span class="eyebrow">Event name</span>
+        <input class="quote-input" name="event" placeholder="e.g. Frequency 2026 Opening Keynote" />
+      </label>
+      <label class="quote-field right">
+        <span class="eyebrow">Date</span>
+        <input class="quote-input" name="date" placeholder="e.g. 14 March 2026" />
+      </label>
+      <label class="quote-field row2">
+        <span class="eyebrow">Languages needed</span>
+        <input class="quote-input" name="langs" placeholder="e.g. Spanish, French, Japanese, Arabic" />
+      </label>
+      <label class="quote-field row2 right">
+        <span class="eyebrow">Estimated attendees</span>
+        <input class="quote-input" name="attendees" placeholder="e.g. 18,000 in-room + 240k stream" />
+      </label>
+      <label class="quote-field full">
+        <span class="eyebrow">Notes (optional)</span>
+        <textarea class="quote-textarea" name="notes" rows="2" placeholder="Tell us about your venue, broadcast plans, or anything unusual…"></textarea>
+      </label>
+      <div class="quote-bar">
+        <span class="mono quote-bar-note">Replies typically arrive within 47 minutes during working hours.</span>
+        <button type="submit" class="btn btn-primary">
+          Send to studio
+          <svg class="btn-arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 7h12M8 2l5 5-5 5"/></svg>
+        </button>
+      </div>
+    </form>
+
+    <div class="quote-success" id="quote-success" style="display:none">
+      <span class="live-dot"><i></i> Received</span>
+      <h2 class="display quote-success-title">
+        We'll be in touch <span class="italic">within the hour</span>.
+      </h2>
+      <p class="quote-success-body">
+        A production manager from our London or Tokyo desk will reach out with
+        a shortlist of interpreters and a draft quote.
+      </p>
+      <button type="button" class="btn btn-ghost quote-success-btn" id="quote-success-btn">
+        Send another
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ───────────────────────────────────── -->
+<footer class="footer" id="about-section">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">everyword<span style="color:var(--accent)">.</span></div>
+        <p class="footer-brand-tag">
+          Translation for live events. Headquartered in London with crews in
+          São Paulo, Lagos, Kyoto and Mexico City.
+        </p>
+      </div>
+      <div>
+        <div class="eyebrow footer-col-h">Service</div>
+        <ul class="footer-col-list">
+          <li><a href="#">Conferences</a></li>
+          <li><a href="#">Concerts</a></li>
+          <li><a href="#">Broadcasts</a></li>
+          <li><a href="#">Town halls</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Multilateral</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="eyebrow footer-col-h">Studio</div>
+        <ul class="footer-col-list">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Crew</a></li>
+          <li><a href="#">Clients</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Journal</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="eyebrow footer-col-h">Contact</div>
+        <ul class="footer-col-list">
+          <li><a href="mailto:hello@everyword.live">hello@everyword.live</a></li>
+          <li><a href="#">+44 20 7946 0118</a></li>
+          <li><a href="#" data-book>Book a quote</a></li>
+          <li><a href="#">Status page</a></li>
+          <li><a href="#">Press kit</a></li>
+          <li><a href="#">Security</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="mono footer-bottom-l">© 2026 everyword studios ltd · co. № 11820432</div>
+      <div class="mono footer-bottom-r">
+        <span>Privacy</span><span>Terms</span><span>DPA</span><span>Accessibility</span>
+      </div>
+      <div class="live-dot"><i></i> 4 events live now</div>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

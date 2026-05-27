@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#F2EDE4"/>
+  <!-- Stylized "e" built from paths so it renders without a custom font.
+       Roughly proportioned to read as the wordmark's "e". -->
+  <path fill="#13130F"
+        d="M22 44.5c-7.2 0-12-5-12-12.4 0-7.4 4.7-12.6 11.5-12.6 6.6 0 11 4.7 11 11.5 0 .9-.06 1.8-.18 2.6H16.6c.45 4.4 3 6.9 6.7 6.9 2.6 0 4.6-1.1 5.9-3.3l3.9 1.8c-2 3.7-5.5 5.5-10.5 5.5
+           zM16.7 29.6h10.6c-.4-3.6-2.6-5.8-5.5-5.8-2.8 0-4.8 2-5.1 5.8z"/>
+  <!-- Period, in the accent red. Positioned baseline-aligned with the "e". -->
+  <circle cx="42.5" cy="40.5" r="4.5" fill="#E5392B"/>
+</svg>
