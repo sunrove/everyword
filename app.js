@@ -524,4 +524,12 @@ function scrollToQuote() {
       scrollToQuote();
     });
   });
+
+  // Brand wordmark → back to top
+  $$('[data-scroll-top]').forEach((b) => {
+    b.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
 })();
